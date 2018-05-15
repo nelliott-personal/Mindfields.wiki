@@ -1,0 +1,1 @@
+Manages the currently loaded, live running state of gameworld.  The Chunk contains an array of 9 active Rooms, including the one the player occupies.
