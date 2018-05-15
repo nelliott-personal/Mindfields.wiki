@@ -1,0 +1,1 @@
+An extension of Entity that the player controls.  
