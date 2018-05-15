@@ -1,0 +1,1 @@
+Scenery elements are the components describing the environment the [Player](Player) experiences.  These include background/foreground tilesets, music, particle effects, animations, and other purely environmental objects.
