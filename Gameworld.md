@@ -1,0 +1,1 @@
+All of the [Rooms](Room) saved for the current [Planet](Planet) the [Player](Player) occupies.
