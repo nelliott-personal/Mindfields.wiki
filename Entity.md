@@ -1,0 +1,1 @@
+Entity is the base class for any non-[Scenery](Scenery) display object.
