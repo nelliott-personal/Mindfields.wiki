@@ -1,1 +1,1 @@
-Manages the currently loaded, live running state of the [Gameworld](Gameworld).  The Chunk contains an array of 9 active [Rooms](Rooms), including the one the [Player](Player) occupies.
+Manages the currently loaded, live running state of the [Gameworld](Gameworld).  The Chunk contains an array of 9 active [Rooms](Room), including the one the [Player](Player) occupies.
